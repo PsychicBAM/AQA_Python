@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","2004","test_login_wrong_password","tests","2026-01-08","passed","2026-01-08","","test_login","",""
+"","1597","test_login_empty_fields","tests","2026-01-08","passed","2026-01-08","","test_login","",""
+"","1903","test_login_locked_out_user","tests","2026-01-08","passed","2026-01-08","","test_login","",""
+"","6968","test_login_performance_glitch_user","tests","2026-01-08","passed","2026-01-08","","test_login","",""
+"","2520","test_login_success","tests","2026-01-08","passed","2026-01-08","","test_login","",""
