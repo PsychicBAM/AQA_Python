@@ -23,11 +23,6 @@ allure generate allure-results -o allure-report --clean
 bash command: Откроется браузер автоматически
 allure open allure-report
 
-## Сборка Docker-образа (build)
-Перейди в папку проекта, где лежит Dockerfile:
-bash command:
-cd "C:\Users\abdal\Desktop\AQA Python"
-
 ## Запусти сборку:
 bash command:
 docker build -t aqa-selenium .
